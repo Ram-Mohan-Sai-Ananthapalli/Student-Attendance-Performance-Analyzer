@@ -1,0 +1,17 @@
+[
+  {
+    "student_id": "101",
+    "date": "2026-12-13",
+    "status": "Present"
+  },
+  {
+    "student_id": "102",
+    "date": "2026-12-13",
+    "status": "Absent"
+  },
+  {
+    "student_id": "101",
+    "date": "2026-12-14",
+    "status": "Present"
+  }
+]

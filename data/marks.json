@@ -1,0 +1,20 @@
+[
+  {
+    "student_id": "101",
+    "subjects": {
+      "SQL": 69,
+      "English": 78,
+      "Computer Science": 89,
+      "Mathematics": 67
+    }
+  },
+  {
+    "student_id": "102",
+    "subjects": {
+      "Python": 78,
+      "English": 90,
+      "SQL": 65,
+      "Mathematics": 89
+    }
+  }
+]
